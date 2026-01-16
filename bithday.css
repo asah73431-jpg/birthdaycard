@@ -1,0 +1,100 @@
+body{
+    background: linear-gradient(#a2d2ff, #efb0c9);
+    /* background: #a2d2ff; */
+    color: #ffffff;
+    text-align: center;
+      font-family: "Happy Monkey", system-ui;
+      
+}
+
+#chapri{
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid #efb0c9;
+}
+
+h1, h2, h4{
+     text-shadow: 0px 0px 1px black ;
+}
+
+
+#bday-age{
+    margin: 5px 0 10px 0;
+    border-radius: 10%;
+    padding: 6px 12px;
+     background:  #efb0c9;
+}
+
+#bday-date{
+    margin: 0;
+    border-radius: 10%;
+    padding: 6px 12px;
+    background:  #efb0c9;
+    
+    
+}
+
+
+#header{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+.gift-img{
+    background-image: url("images/gift\ cover.webp");
+    background-size: cover;
+    height: 400px;
+    width: 500px;
+    margin: 0 auto;
+    border: 6px solid white;
+    border-radius: 10px;
+}
+
+.gift-section{
+    margin-top: 50px;
+}
+
+.gift-title{
+    margin-bottom: 4px;
+}
+.gift-hint{
+    margin: 0 0 19px 0 ;
+    
+}
+
+
+#gift-img-happy:hover{
+    background-image: url("images/giphy.gif");
+}
+
+#gift-img-hot:hover{
+    background-image:url("images/meme.gif") ;
+}
+
+#gift-img-you:hover{
+    background-image: url("images/thomas.gif");
+}
+
+#gift-img-one:hover{
+    background-image: url("images/ironman.gif");
+}
+
+#gift-img-cheers{
+    height: 200px;
+}
+
+#gift-img-cheers:hover{
+    background-image: url("images/cheers.gif");
+}
+
+#footer{
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a{
+    color: white;
+}
